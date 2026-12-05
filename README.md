@@ -64,6 +64,10 @@ Estou construindo minha base com Python e ferramentas que fazem parte do dia a d
 <a href="https://github.com/LucasxsDev/Conta-Banc-ria-em-POO">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=LucasxsDev&repo=Conta-Banc-ria-em-POO&bg_color=000000&title_color=ffffff&text_color=cccccc&icon_color=ffffff&border_color=ffffff" alt="Conta Bancária em POO" />
 </a>
+&nbsp;&nbsp;
+<a href="https://github.com/LucasxsDev/curso-python-poo-guanabara">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=LucasxsDev&repo=curso-python-poo-guanabara&bg_color=000000&title_color=ffffff&text_color=cccccc&icon_color=ffffff&border_color=ffffff" alt="Curso Python POO - Guanabara" />
+</a>
 
 </div>
 
