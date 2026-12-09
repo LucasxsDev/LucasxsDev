@@ -61,7 +61,7 @@ Estou construindo minha base com Python e ferramentas que fazem parte do dia a d
 |---------|-----------|-------------|
 | Python |
 | [Conta-Bancária-em-POO](https://github.com/LucasxsDev/Conta-Banc-ria-em-POO) | Conta bancária feita com programação orientada a objetos | Python |
-| [curso-python-poo-guanabara](https://github.com/LucasxsDev/curso-python-poo-guanabara) | Desafios resolvidos do curso Python 3 - Mundo 4 (POO), do Gustavo Guanabara | Python, rich |
+| [análise de dados escolares](https://github.com/LucasxsDev/school-data-analysis-oop) | Desafios resolvidos do curso Python 3 - Mundo 4 (POO), do Gustavo Guanabara | Python, rich |
 
 </div>
 
