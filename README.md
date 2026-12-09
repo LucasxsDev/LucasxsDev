@@ -59,7 +59,7 @@ Estou construindo minha base com Python e ferramentas que fazem parte do dia a d
 
 | Projeto | Descrição | Tecnologias |
 |---------|-----------|-------------|
-| [Python-First-Steps](https://github.com/LucasxsDev/Python-First-Steps) | Primeiros passos e exercícios em Python | Python |
+| Python |
 | [Conta-Bancária-em-POO](https://github.com/LucasxsDev/Conta-Banc-ria-em-POO) | Conta bancária feita com programação orientada a objetos | Python |
 | [curso-python-poo-guanabara](https://github.com/LucasxsDev/curso-python-poo-guanabara) | Desafios resolvidos do curso Python 3 - Mundo 4 (POO), do Gustavo Guanabara | Python, rich |
 
