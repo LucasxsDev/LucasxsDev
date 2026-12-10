@@ -32,7 +32,7 @@ trabalhar com análise de dados. Documento aqui cada etapa da minha
 evolução.
 
 **Ferramentas**
-Python · PostgreSQL · Excel · Power BI · Git · Linux (Ubuntu e oracle)
+Python · PostgreSQL · Excel · Power BI · Git · Linux (Ubuntu e Oracle)
 
 **Em andamento**
 Programação orientada a objetos · APIs com FastAPI · Aprofundamento em linux
