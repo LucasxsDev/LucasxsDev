@@ -25,14 +25,20 @@
 
 ## ▍ Sobre mim
 
-Sou o **Lucas Eduardo**, estudante de programação com foco em **análise de dados**.
+### Lucas Eduardo
 
-Estou construindo minha base com Python e ferramentas que fazem parte do dia a dia de quem trabalha com dados, e documento essa evolução aqui no GitHub, projeto por projeto.
+Estudante de programação construindo uma base sólida em Python para
+trabalhar com análise de dados. Documento aqui cada etapa da minha
+evolução.
 
-- 🐍 Praticando **Python** e versionando tudo com **Git**
-- 📊 Explorando dados com **Excel**, **Power BI** e **PostgreSQL**
-- ⚙️ Dando os primeiros passos em APIs com **FastAPI**
-- 🐧 Usando **Linux Ubuntu** no dia a dia
+**Ferramentas**
+Python · PostgreSQL · Excel · Power BI · Git · Linux (Ubuntu e oracle)
+
+**Em andamento**
+Programação orientada a objetos · APIs com FastAPI · Aprofundamento em linux
+
+**Objetivo**
+Atuar como analista de dados e, mais adiante, com inteligência artificial.
 
 <br>
 
