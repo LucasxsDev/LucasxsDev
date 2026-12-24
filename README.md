@@ -48,6 +48,7 @@ Atuar como analista de dados e, mais adiante, com inteligência artificial.
 
 ![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
 ![Linux](https://img.shields.io/badge/Ubuntu-000000?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Linux](https://img.shields.io/badge/Oracle-000000?style=for-the-badge&logo=oracle&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-000000?style=for-the-badge&logo=microsoftexcel&logoColor=white)
@@ -67,7 +68,7 @@ Atuar como analista de dados e, mais adiante, com inteligência artificial.
 |---------|-----------|-------------|
 | Python |
 | [Conta-Bancária-em-POO](https://github.com/LucasxsDev/Conta-Banc-ria-em-POO) | Conta bancária feita com programação orientada a objetos | Python |
-| [análise de dados escolares](https://github.com/LucasxsDev/school-data-analysis-oop) | Análise de dados escolares com Python usando Programação Orientada a Objetos (POO): classes para alunos, turmas e notas, com cálculo de médias e estatísticas. | Python, rich |
+| [análise de dados escolares](https://github.com/LucasxsDev/school-data-analysis-oop) | Análise de dados escolares com Python usando Programação Orientada a Objetos (POO): classes para alunos, turmas e notas, com cálculo de médias e estatísticas. | Python |
 
 </div>
 
